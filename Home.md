@@ -3,6 +3,8 @@ Welcome to the TheUltimateAutomationTool wiki!
 
 The Ultimate Automation Tool (TUAT) is a tool to simplify home automations. TUAT supports several kinds of automation methods like State Machine and Flows, but also several kinds of scripting languages like JavaScript and Python.
 
+Check out the TUAT Video Channel on youtube (https://www.youtube.com/channel/UCqv-Tf5SnPZXOgMJXbOAtNw)
+
 (wiki is under construction)
 
 Example:
