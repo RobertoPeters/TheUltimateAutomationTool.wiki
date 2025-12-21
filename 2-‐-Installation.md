@@ -23,7 +23,7 @@ Example:
 sample docker-compose.yml file that includes Home Assistant container:
 ```
 services:
-  hasm:
+  tuat:
     image: robertpeters/theultimateautomationtool:latest
     environment:
       - TZ=Europe/Amsterdam
